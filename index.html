@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080609">
+  <title>Happy Birthday Sembaruthi ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PASSWORD SCREEN -->
+<div id="lockScreen">
+  <div class="lock-orb orb-one"></div>
+  <div class="lock-orb orb-two"></div>
+
+  <div class="lock-content glass">
+    <div class="lock-logo">S <span>♥</span> S</div>
+    <p class="eyebrow">A SPECIAL WORLD</p>
+    <h1>Only for <span>Sembaruthi</span></h1>
+    <p class="lock-sub">A little surprise made with endless love.</p>
+
+    <input type="password" id="passwordInput"
+      placeholder="Enter your secret password"
+      onkeydown="if(event.key==='Enter') unlock()">
+
+    <button class="unlock-btn" onclick="unlock()">
+      Unlock Your Surprise ♡
+    </button>
+
+    <p id="passwordError"></p>
+    <small>MADE WITH LOVE · SANJAY ❤️</small>
+  </div>
+</div>
+
+<!-- LOADING SCREEN -->
+<div id="loadingScreen">
+  <div class="loading-heart">♥</div>
+  <p class="eyebrow">PREPARING YOUR WORLD</p>
+  <h2 class="loading-title">Something Beautiful Awaits...</h2>
+  <p class="loading-sub">Creating memories just for you</p>
+  <div class="loading-line"><div id="loadingFill"></div></div>
+  <p id="loadingPercent">0%</p>
+</div>
+
+<!-- CINEMATIC BACKGROUND -->
+<div id="sceneBackground">
+  <div class="aurora aurora-one"></div>
+  <div class="aurora aurora-two"></div>
+  <div id="particles"></div>
+  <div id="petals"></div>
+</div>
+
+<!-- MAIN WEBSITE -->
+<div id="website">
+
+<header>
+  <a href="#home" class="logo">S<span>♥</span>S</a>
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+  <nav id="nav">
+    <a href="#home">HOME</a>
+    <a href="#story">OUR STORY</a>
+    <a href="#memories">MEMORIES</a>
+    <a href="#letter">LETTER</a>
+    <a href="#gifts">GIFTS</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- SCENE 01 -->
+<section class="hero scene reveal" id="home">
+  <div class="hero-glow"></div>
+
+  <div class="hero-content">
+    <p class="eyebrow">A DAY MADE JUST FOR YOU</p>
+    <div class="hero-heart">♥</div>
+
+    <h1>Happy Birthday<br><span>Sembaruthi</span></h1>
+
+    <p>To the girl who makes ordinary moments feel magical.</p>
+
+    <a href="#story" class="btn">Enter Our Story ↓</a>
+    <div class="scroll-hint">SCROLL TO EXPLORE</div>
+  </div>
+
+  <div class="hero-side-text">A BEAUTIFUL JOURNEY · CHAPTER 01</div>
+</section>
+
+<!-- SCENE 02 -->
+<section class="section intro scene reveal" id="story">
+  <p class="eyebrow">CHAPTER 01 · THE BEGINNING</p>
+
+  <h2 class="section-title">
+    Some stories are written.<br>
+    <span class="gold">Ours is felt.</span>
+  </h2>
+
+  <div class="intro-grid">
+    <div class="intro-img tilt-card">
+      <img src="photo 6.jpeg" alt="Our first memory">
+      <div class="image-caption">A moment to remember ❤️</div>
+    </div>
+
+    <div class="intro-text">
+      <span class="big-quote">“</span>
+      <p>சில மனிதர்கள் நம் வாழ்க்கையில் வந்த பிறகு, எல்லாமே அழகாக மாறிவிடும்.</p>
+      <p>அப்படித்தான் நீயும் என் வாழ்க்கையில் வந்தாய். உன்னுடன் இருக்கும் ஒவ்வொரு நொடியும் எனக்கு ஒரு அழகான நினைவு.</p>
+      <p>உன்னைப் பற்றிய நினைவுகள் தான் என் மனதில் இருக்கும் அழகான பொக்கிஷம்.</p>
+      <p class="signature">With love, Sanjay ❤️</p>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 03 -->
+<section class="image-section scene reveal">
+  <div class="chapter-photo">
+    <img src="photo1.jpeg" alt="A special memory">
+  </div>
+
+  <div class="chapter-content">
+    <p class="eyebrow">CHAPTER 02 · OUR BEGINNING</p>
+    <h2>One Beautiful Beginning</h2>
+    <p>ஒரு சிறிய சந்திப்பு... ஆயிரம் அழகான நினைவுகளின் தொடக்கம்.</p>
+    <p>உன்னை முதன்முதலில் பார்த்த அந்த நொடி, என் வாழ்க்கையில் மறக்க முடியாத அழகான தருணமாக மாறியது.</p>
+    <p class="chapter-signature">Forever yours ❤️</p>
+  </div>
+</section>
+
+<!-- SCENE 04 -->
+<section class="section scene reveal">
+  <p class="eyebrow center">CHAPTER 03 · OUR JOURNEY</p>
+  <h2 class="section-title center">Six Years of <span class="gold">Us</span></h2>
+  <p class="section-desc center">ஆறு வருடங்கள்... மறக்க முடியாத பல தருணங்கள்.</p>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <span class="timeline-number">01</span>
+      <div><h3>The Beginning</h3><p>நம் கதையின் முதல் அழகான பக்கம்.</p></div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-number">02</span>
+      <div><h3>Beautiful Memories</h3><p>சிரிப்புகள், பேச்சுகள், சின்ன சின்ன சந்தோஷங்கள்.</p></div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-number">03</span>
+      <div><h3>Every Little Moment</h3><p>சாதாரண நாட்களையும் அழகாக்கிய நினைவுகள்.</p></div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-number">04</span>
+      <div><h3>Our Next Chapter</h3><p>இன்னும் எழுதப்படாத அழகான பக்கங்கள்.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 05 -->
+<section class="section scene reveal" id="memories">
+  <p class="eyebrow center">CHAPTER 04 · THE MEMORIES</p>
+  <h2 class="section-title center">Moments That <span class="gold">Stay</span></h2>
+  <p class="section-desc center">Every picture holds a little piece of our story.</p>
+
+  <div class="photo-grid">
+    <div class="photo-card tilt-card"><img src="photo 3.jpeg" alt="Memory one"><span>Beautiful You</span></div>
+    <div class="photo-card tilt-card"><img src="photo 4.jpeg" alt="Memory two"><span>Our Moments</span></div>
+    <div class="photo-card tilt-card"><img src="photo 5.jpeg" alt="Memory three"><span>Sweet Memories</span></div>
+    <div class="photo-card tilt-card"><img src="photo 6.jpeg" alt="Memory four"><span>Always Special</span></div>
+    <div class="photo-card tilt-card"><img src="photo 2.jpeg" alt="Memory five"><span>My Favourite</span></div>
+    <div class="photo-card tilt-card"><img src="photo1.jpeg" alt="Memory six"><span>Forever Remembered</span></div>
+  </div>
+</section>
+
+<!-- SCENE 06 -->
+<section class="image-section scene reveal">
+  <div class="chapter-photo">
+    <img src="photo 2.jpeg" alt="Your beautiful smile">
+  </div>
+  <div class="chapter-content">
+    <p class="eyebrow">CHAPTER 05 · YOUR SMILE</p>
+    <h2>Your Smile, My Favourite View</h2>
+    <p>உன் சிரிப்பைப் பார்த்தாலே என் நாளே அழகாகிவிடும்.</p>
+    <p>உலகத்தில் எத்தனையோ அழகான விஷயங்கள் இருந்தாலும், எனக்குப் பிடித்தமான அழகு உன் சிரிப்புதான்.</p>
+    <p class="chapter-signature">Keep smiling, my girl ❤️</p>
+  </div>
+</section>
+
+<!-- SCENE 07 -->
+<section class="section scene reveal">
+  <p class="eyebrow center">CHAPTER 06 · THE LITTLE THINGS</p>
+  <h2 class="section-title center">Little Things, <span class="gold">Big Love</span></h2>
+
+  <div class="little-grid">
+    <div class="little-card tilt-card"><span>🌹</span><h3>Your Smile</h3><p>உன் அழகான சிரிப்பு.</p></div>
+    <div class="little-card tilt-card"><span>✨</span><h3>Your Voice</h3><p>உன் குரலில் இருக்கும் இனிமை.</p></div>
+    <div class="little-card tilt-card"><span>🦋</span><h3>Your Nature</h3><p>உன்னுடைய அழகான மனம்.</p></div>
+    <div class="little-card tilt-card"><span>💫</span><h3>Your Care</h3><p>நீ காட்டும் அக்கறை.</p></div>
+  </div>
+</section>
+
+<!-- SCENE 08 -->
+<section class="section scene reveal">
+  <p class="eyebrow center">CHAPTER 07 · 21 LITTLE REASONS</p>
+  <h2 class="section-title center">Why You're <span class="gold">Special</span></h2>
+
+  <div class="reason-grid">
+    <div class="reason"><span>01</span><p>Your beautiful smile</p></div>
+    <div class="reason"><span>02</span><p>Your kind heart</p></div>
+    <div class="reason"><span>03</span><p>Your cute expressions</p></div>
+    <div class="reason"><span>04</span><p>Your lovely voice</p></div>
+    <div class="reason"><span>05</span><p>Your caring nature</p></div>
+    <div class="reason"><span>06</span><p>Your beautiful eyes</p></div>
+    <div class="reason"><span>07</span><p>Your little talks</p></div>
+    <div class="reason"><span>08</span><p>Your happiness</p></div>
+    <div class="reason"><span>09</span><p>Your lovely style</p></div>
+    <div class="reason"><span>10</span><p>Your confidence</p></div>
+    <div class="reason"><span>11</span><p>Your honesty</p></div>
+    <div class="reason"><span>12</span><p>Your sweet memories</p></div>
+    <div class="reason"><span>13</span><p>Your laughter</p></div>
+    <div class="reason"><span>14</span><p>Your uniqueness</p></div>
+    <div class="reason"><span>15</span><p>Your strength</p></div>
+    <div class="reason"><span>16</span><p>Your lovely heart</p></div>
+    <div class="reason"><span>17</span><p>Your little surprises</p></div>
+    <div class="reason"><span>18</span><p>Your sweet presence</p></div>
+    <div class="reason"><span>19</span><p>Your dreams</p></div>
+    <div class="reason"><span>20</span><p>Your beautiful soul</p></div>
+    <div class="reason"><span>21</span><p>Simply because you're YOU ❤️</p></div>
+  </div>
+</section>
+
+<!-- SCENE 09 -->
+<section class="image-section scene reveal">
+  <div class="chapter-photo">
+    <img src="photo 5.jpeg" alt="A promise">
+  </div>
+  <div class="chapter-content">
+    <p class="eyebrow">CHAPTER 08 · A PROMISE</p>
+    <h2>A Little Promise</h2>
+    <p>உன் சந்தோஷம் எப்போதும் அழகாக இருக்க வேண்டும் என்பதே என் ஆசை.</p>
+    <p>உன் கனவுகள் எல்லாம் நிறைவேறி, நீ நினைக்கும் வாழ்க்கையை அழகாக வாழ வேண்டும்.</p>
+    <p class="chapter-signature">Always wishing the best for you ❤️</p>
+  </div>
+</section>
+
+<!-- SCENE 10 -->
+<section class="section letter scene reveal" id="letter">
+  <p class="eyebrow center">CHAPTER 09 · A LETTER FOR YOU</p>
+  <h2 class="section-title center">Words From <span class="gold">My Heart</span></h2>
+
+  <div class="letter-box glass">
+    <div class="letter-flower">💌</div>
+    <p>Dear Sembaruthi,</p>
+    <p>உனக்காக இந்த website உருவாக்கும்போது, நம்முடைய நினைவுகள் ஒவ்வொன்றும் என் மனதில் வந்தது.</p>
+    <p>உன்னுடைய சிரிப்பு, உன்னுடைய பேச்சு, நம்முடைய சின்ன சின்ன தருணங்கள்... இவை எல்லாமே எனக்கு மிகவும் ஸ்பெஷல்.</p>
+    <p>உன் வாழ்க்கையில் நிறைய சந்தோஷங்கள் வர வேண்டும். நீ நினைக்கும் எல்லா கனவுகளும் நனவாக வேண்டும்.</p>
+    <p>எப்போதும் சிரித்துக்கொண்டே இரு. உனக்காக உருவாக்கிய இந்த சின்ன உலகம் உனக்கு பிடிக்கும் என்று நம்புகிறேன்.</p>
+    <p class="letter-sign">With lots of love,<br><span>Sanjay ❤️</span></p>
+  </div>
+</section>
+
+<!-- SCENE 11 -->
+<section class="section scene reveal">
+  <p class="eyebrow center">CHAPTER 10 · MEMORY BOX</p>
+  <h2 class="section-title center">Our Little <span class="gold">Memory Box</span></h2>
+
+  <div class="memory-grid">
+    <div class="memory-photo tilt-card"><img src="photo1.jpeg" alt="Memory one"></div>
+    <div class="memory-photo tilt-card"><img src="photo 6.jpeg" alt="Memory two"></div>
+    <div class="memory-photo tilt-card"><img src="photo 8.jpeg" alt="Memory three"></div>
+  </div>
+
+  <p class="section-desc center">Some memories never fade. They become a part of us.</p>
+</section>
+
+<!-- SCENE 12 -->
+<section class="section scene reveal" id="gifts">
+  <p class="eyebrow center">CHAPTER 11 · LITTLE SURPRISES</p>
+  <h2 class="section-title center">A Few Gifts, <span class="gold">Just For You</span></h2>
+  <p class="section-desc center">ஒவ்வொன்றையும் திறந்து பார். உனக்காக ஒரு சின்ன surprise!</p>
+
+  <div class="gift-grid">
+    <div class="gift-card tilt-card">
+      <div class="gift-icon">💐</div>
+      <h3>Virtual Roses</h3>
+      <p>A bouquet of love</p>
+      <button onclick="openGift('rose')">Open Gift ↗</button>
+    </div>
+
+    <div class="gift-card tilt-card">
+      <div class="gift-icon">💌</div>
+      <h3>Secret Letter</h3>
+      <p>Words from my heart</p>
+      <button onclick="openGift('letter')">Open Gift ↗</button>
+    </div>
+
+    <div class="gift-card tilt-card">
+      <div class="gift-icon">📸</div>
+      <h3>Memory Box</h3>
+      <p>Our beautiful moments</p>
+      <button onclick="openGift('memory')">Open Gift ↗</button>
+    </div>
+
+    <div class="gift-card tilt-card">
+      <div class="gift-icon">🎟️</div>
+      <h3>Love Coupons</h3>
+      <p>Little promises for you</p>
+      <button onclick="openGift('coupons')">Open Gift ↗</button>
+    </div>
+
+    <div class="gift-card tilt-card">
+      <div class="gift-icon">🧸</div>
+      <h3>Teddy Surprise</h3>
+      <p>A soft hug for you</p>
+      <button onclick="openGift('teddy')">Open Gift ↗</button>
+    </div>
+
+    <div class="gift-card tilt-card">
+      <div class="gift-icon">🎁</div>
+      <h3>Birthday Gift</h3>
+      <p>Something special awaits</p>
+      <button onclick="openGift('birthday')">Open Gift ↗</button>
+    </div>
+
+    <div class="gift-card special-gift tilt-card">
+      <div class="gift-icon">🔑❤️</div>
+      <h3>Final Surprise</h3>
+      <p>The most special one</p>
+      <button onclick="openGift('final')">Open Gift ↗</button>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 13 -->
+<section class="image-section scene reveal">
+  <div class="chapter-photo">
+    <img src="photo 7.jpeg" alt="Our next chapter">
+  </div>
+  <div class="chapter-content">
+    <p class="eyebrow">CHAPTER 12 · THE FUTURE</p>
+    <h2>The Story Continues...</h2>
+    <p>அழகான நினைவுகளுக்கு முடிவில்லை. இன்னும் பல பக்கங்கள் காத்திருக்கின்றன.</p>
+    <p>கடந்த காலம் நமக்கு நினைவுகள். எதிர்காலம் இன்னும் எழுதப்படாத ஒரு அழகான கதை.</p>
+    <p class="chapter-signature">To many more beautiful moments ❤️</p>
+  </div>
+</section>
+
+<!-- SCENE 14 -->
+<section class="section birthday-wish scene reveal">
+  <p class="eyebrow center">CHAPTER 13 · YOUR SPECIAL DAY</p>
+  <div class="wish-heart">♥</div>
+  <h2 class="section-title center">May Your Dreams<br><span class="gold">Come True</span></h2>
+  <p class="section-desc center">உன் வாழ்க்கை முழுவதும் அன்பும், மகிழ்ச்சியும், வெற்றியும் நிறைந்திருக்கட்டும்.</p>
+  <div class="wish-stars">✦ &nbsp; ✧ &nbsp; ✦ &nbsp; ✧ &nbsp; ✦</div>
+</section>
+
+<!-- SCENE 15 -->
+<section class="final scene reveal">
+  <p class="eyebrow">THE END OF THIS LITTLE MOVIE</p>
+  <div class="final-heart">❤️</div>
+  <h2>Happy Birthday<br><span>Sembaruthi</span></h2>
+  <p>You're not just a part of my memories.<br>You're one of the most beautiful chapters.</p>
+  <div class="final-names">SEMBARUTHI <span>♥</span> SANJAY</div>
+  <p class="final-small">Made with endless love · Always special</p>
+  <a href="#home" class="btn">Watch Again ↑</a>
+</section>
+
+</main>
+
+<footer>
+  <p>Designed with ❤️ by Sanjay for Sembaruthi</p>
+  <p class="footer-small">A little world, made with a lot of love.</p>
+</footer>
+
+</div>
+
+<!-- SEVEN GIFT POPUP -->
+<div id="giftModal" onclick="closeGiftOutside(event)">
+  <div class="modal-box glass">
+    <button class="close-modal" onclick="closeGift()" aria-label="Close">×</button>
+    <div id="giftBody"></div>
+  </div>
+</div>
+
+<!-- BACKGROUND MUSIC: ONLY ONCE -->
+<audio id="bgMusic" src="SONG.mp3" loop preload="auto"></audio>
+<button class="music-btn" id="musicButton" onclick="toggleMusic()" aria-label="Toggle music">♫</button>
+
+<!-- SCRIPT: ONLY ONCE, AT THE END -->
+<script src="script.js"></script>
+<div class="love-surprise">
+  <p>One little surprise is waiting for you...</p>
+  <button class="love-button" onclick="sendLove()">
+    Click for a this 😉
+  </button>
+
+  <div id="loveAnimation">
+    <div class="love-emoji" id="loveEmoji">😉</div>
+    <div class="kiss-message">A Kiss Just For You! 💋</div>
+  </div>
+</div>
+
+</body>
+</html>
